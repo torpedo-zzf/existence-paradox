@@ -63,6 +63,6 @@ test('IndexTTS adapter: real Episode 01 handoff manifest validates cleanly again
   );
   const check = validateIndexTtsManifest(realManifest, episode);
   assert.equal(check.ok, true, check.errors.join('; '));
-  assert.equal(realManifest.deliverables.length, 15);
-  assert.equal(realManifest.deliverables.some((d) => d.scene_id === 'lin_call'), false);
+  assert.equal(realManifest.deliverables.length, 7);
+  assert.equal(realManifest.deliverables.some((d) => d.scene_id === 'lin_call' || d.scene_id === 'ending_meeting'), false);
 });

@@ -1,0 +1,188 @@
+{
+  "task_id": "VID-203-batch2",
+  "status": "review",
+  "provider": "metaso",
+  "model": "MiniMax-H3",
+  "transport": "direct_http",
+  "comfyui_used": false,
+  "oss_staged_assets": [
+    {
+      "asset_id": "LOC-003-r1",
+      "local_path": "assets/inbox/LOC-003/LOC-003-r1.png",
+      "ok": true,
+      "object_key": "staging/existence-paradox/473a7ea5caad1726a148bd89fca871e9e318794c99b3c102c290834cf6b38e4c.png",
+      "sha256": "473a7ea5caad1726a148bd89fca871e9e318794c99b3c102c290834cf6b38e4c",
+      "size_bytes": 1886028,
+      "mime_type": "image/png",
+      "deduplicated": false,
+      "ttl_seconds": 7200,
+      "reachability_http_status": 206,
+      "reachability_content_type": "image/png"
+    },
+    {
+      "asset_id": "LOC-004-r1",
+      "local_path": "assets/inbox/LOC-004/LOC-004-r1.png",
+      "ok": true,
+      "object_key": "staging/existence-paradox/005e9282936587b91e771c18acd270f195028f5c25cd816384c2d30d73d6366c.png",
+      "sha256": "005e9282936587b91e771c18acd270f195028f5c25cd816384c2d30d73d6366c",
+      "size_bytes": 2603621,
+      "mime_type": "image/png",
+      "deduplicated": false,
+      "ttl_seconds": 7200,
+      "reachability_http_status": 206,
+      "reachability_content_type": "image/png"
+    },
+    {
+      "asset_id": "CHAR-002-r2",
+      "local_path": "assets/inbox/CHAR-002/CHAR-002-r2.png",
+      "ok": true,
+      "object_key": "staging/existence-paradox/0c43be192978e00db1c51c3181e1c2ebf5937a5d824c84433e83c201448479ca.png",
+      "sha256": "0c43be192978e00db1c51c3181e1c2ebf5937a5d824c84433e83c201448479ca",
+      "size_bytes": 1758832,
+      "mime_type": "image/png",
+      "deduplicated": true,
+      "ttl_seconds": 7200,
+      "reachability_http_status": 206,
+      "reachability_content_type": "image/png"
+    },
+    {
+      "asset_id": "VOICE-001-master-r2",
+      "local_path": "assets/inbox/voice/VOICE-001-master-r2.wav",
+      "ok": true,
+      "object_key": "staging/existence-paradox/f3a78c2517c6008def3acc74ebc5c84bdff8742f4af39f3fdee3690e4d3ac088.wav",
+      "sha256": "f3a78c2517c6008def3acc74ebc5c84bdff8742f4af39f3fdee3690e4d3ac088",
+      "size_bytes": 432044,
+      "mime_type": "audio/x-wav",
+      "deduplicated": true,
+      "ttl_seconds": 7200,
+      "reachability_http_status": 206,
+      "reachability_content_type": "audio/x-wav"
+    }
+  ],
+  "deliverables": [
+    {
+      "asset_id": "EP01-S03-VID01",
+      "scene_id": "door_anomaly",
+      "task_id": "2126938046238576640",
+      "resolution": "768P",
+      "duration": 6,
+      "usage": {
+        "total_seconds": 6,
+        "input_seconds": 0,
+        "output_seconds": 6,
+        "input_image_count": 1
+      },
+      "output_path": "assets/generated/video/EP01-S03-VID01-768p.mp4",
+      "size_bytes": 3660166,
+      "sha256": "d0a28ca02742f9cc1fb53aa9161d97bd4bb334a6e6d7b6dd49c616322fc82596",
+      "ffprobe": {
+        "ok": true,
+        "data": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1344,
+              "height": 768
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "32000",
+              "channels": 2
+            }
+          ],
+          "format": {
+            "duration": "6.583333",
+            "size": "3660166"
+          }
+        }
+      }
+    },
+    {
+      "asset_id": "EP01-S06-VID01",
+      "scene_id": "crossroads",
+      "task_id": "2126938048702464000",
+      "resolution": "768P",
+      "duration": 6,
+      "usage": {
+        "total_seconds": 6,
+        "input_seconds": 0,
+        "output_seconds": 6,
+        "input_image_count": 1
+      },
+      "output_path": "assets/generated/video/EP01-S06-VID01-768p.mp4",
+      "size_bytes": 1304956,
+      "sha256": "cb2b24b70cf9e1112823bc1ade9ece7571c998d572531b5342e0b4719e192454",
+      "ffprobe": {
+        "ok": true,
+        "data": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1344,
+              "height": 768
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "32000",
+              "channels": 2
+            }
+          ],
+          "format": {
+            "duration": "6.583333",
+            "size": "1304956"
+          }
+        }
+      }
+    },
+    {
+      "asset_id": "EP01-S08-VID01",
+      "scene_id": "ending_meeting",
+      "task_id": "2126938052228042752",
+      "resolution": "768P",
+      "duration": 8,
+      "usage": {
+        "total_seconds": 8,
+        "input_seconds": 0,
+        "output_seconds": 8,
+        "input_image_count": 2,
+        "input_audio_seconds": 9
+      },
+      "output_path": "assets/generated/video/EP01-S08-VID01-768p.mp4",
+      "size_bytes": 5604272,
+      "sha256": "62190e09143af8e637d410dd0fe1bc60d158c3210cb4a9fdda563a386a6c70e9",
+      "ffprobe": {
+        "ok": true,
+        "data": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1344,
+              "height": 768
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "32000",
+              "channels": 2
+            }
+          ],
+          "format": {
+            "duration": "8.000000",
+            "size": "5604272"
+          }
+        }
+      }
+    }
+  ]
+}

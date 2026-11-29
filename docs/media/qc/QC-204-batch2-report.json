@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "task_id": "QC-204",
+  "phase": 2,
+  "generated_by": "scripts/media-qc/run-qc.mjs",
+  "tool": {
+    "name": "media-qc",
+    "version": "1.0.0",
+    "network_access": false,
+    "paid_calls": false,
+    "local_only": true
+  },
+  "environment": {
+    "node": "v24.15.0",
+    "ffprobe": "9.0.2",
+    "ffmpeg": "9.0.2"
+  },
+  "spec_source": ".local/batch2-qc-spec.json",
+  "reproduction": "node scripts/media-qc/run-qc.mjs --report docs/media/qc/QC-204-report.json",
+  "scope": {
+    "automated_checks": [
+      "local file exists and is a regular file",
+      "SHA-256 checksum when expectedSha256 is provided",
+      "video stream: h264, exact width/height, duration > 0",
+      "native audio stream: aac, sample rate, channels when requireAudio is true",
+      "volume: mean_volume/max_volume, no clipping above 0 dB"
+    ],
+    "review_boundaries": [
+      "Technical container, stream and volume QC only.",
+      "Visual continuity, lip sync, timbre, speaker consistency and transcript accuracy require separate Codex/owner review.",
+      "No network, provider or paid calls were made."
+    ]
+  },
+  "verification_commands": [
+    "ffprobe -v error -protocol_whitelist file -print_format json -show_streams -show_format <asset>",
+    "ffmpeg -hide_banner -nostdin -nostats -protocol_whitelist file -i <asset> -map 0:a:0 -vn -af volumedetect -f null -"
+  ],
+  "summary": {
+    "ok": true,
+    "total": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "EP01-S03-VID01",
+      "path": "assets/generated/video/EP01-S03-VID01-768p.mp4",
+      "ok": true,
+      "size_bytes": 3660166,
+      "checks": {
+        "file": {
+          "ok": true,
+          "path": "assets/generated/video/EP01-S03-VID01-768p.mp4",
+          "size_bytes": 3660166,
+          "is_file": true
+        },
+        "sha256": {
+          "ok": true,
+          "expected": "d0a28ca02742f9cc1fb53aa9161d97bd4bb334a6e6d7b6dd49c616322fc82596",
+          "actual": "d0a28ca02742f9cc1fb53aa9161d97bd4bb334a6e6d7b6dd49c616322fc82596",
+          "match": true
+        },
+        "video_stream": {
+          "ok": true,
+          "present": true,
+          "codec": "h264",
+          "width": 1344,
+          "height": 768,
+          "duration_seconds": 6.583333,
+          "stream_duration_seconds": 6.583333,
+          "format_duration_seconds": 6.583333,
+          "avg_frame_rate": "24/1"
+        },
+        "audio_stream": {
+          "ok": true,
+          "required": true,
+          "present": true,
+          "native": true,
+          "audio_role": "ambient_native",
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "duration_seconds": 6.575
+        },
+        "volume": {
+          "ok": true,
+          "required": true,
+          "mean_volume_db": -45.6,
+          "max_volume_db": -30.6,
+          "clipping_threshold_db": 0,
+          "clipping": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "EP01-S06-VID01",
+      "path": "assets/generated/video/EP01-S06-VID01-768p.mp4",
+      "ok": true,
+      "size_bytes": 1304956,
+      "checks": {
+        "file": {
+          "ok": true,
+          "path": "assets/generated/video/EP01-S06-VID01-768p.mp4",
+          "size_bytes": 1304956,
+          "is_file": true
+        },
+        "sha256": {
+          "ok": true,
+          "expected": "cb2b24b70cf9e1112823bc1ade9ece7571c998d572531b5342e0b4719e192454",
+          "actual": "cb2b24b70cf9e1112823bc1ade9ece7571c998d572531b5342e0b4719e192454",
+          "match": true
+        },
+        "video_stream": {
+          "ok": true,
+          "present": true,
+          "codec": "h264",
+          "width": 1344,
+          "height": 768,
+          "duration_seconds": 6.583333,
+          "stream_duration_seconds": 6.583333,
+          "format_duration_seconds": 6.583333,
+          "avg_frame_rate": "24/1"
+        },
+        "audio_stream": {
+          "ok": true,
+          "required": true,
+          "present": true,
+          "native": true,
+          "audio_role": "ambient_native",
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "duration_seconds": 6.575
+        },
+        "volume": {
+          "ok": true,
+          "required": true,
+          "mean_volume_db": -38.8,
+          "max_volume_db": -3.9,
+          "clipping_threshold_db": 0,
+          "clipping": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "EP01-S08-VID01",
+      "path": "assets/generated/video/EP01-S08-VID01-768p.mp4",
+      "ok": true,
+      "size_bytes": 5604272,
+      "checks": {
+        "file": {
+          "ok": true,
+          "path": "assets/generated/video/EP01-S08-VID01-768p.mp4",
+          "size_bytes": 5604272,
+          "is_file": true
+        },
+        "sha256": {
+          "ok": true,
+          "expected": "62190e09143af8e637d410dd0fe1bc60d158c3210cb4a9fdda563a386a6c70e9",
+          "actual": "62190e09143af8e637d410dd0fe1bc60d158c3210cb4a9fdda563a386a6c70e9",
+          "match": true
+        },
+        "video_stream": {
+          "ok": true,
+          "present": true,
+          "codec": "h264",
+          "width": 1344,
+          "height": 768,
+          "duration_seconds": 8,
+          "stream_duration_seconds": 8,
+          "format_duration_seconds": 8,
+          "avg_frame_rate": "24/1"
+        },
+        "audio_stream": {
+          "ok": true,
+          "required": true,
+          "present": true,
+          "native": true,
+          "audio_role": "native_dialogue",
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "duration_seconds": 8
+        },
+        "volume": {
+          "ok": true,
+          "required": true,
+          "mean_volume_db": -17.4,
+          "max_volume_db": -4.4,
+          "clipping_threshold_db": 0,
+          "clipping": false
+        }
+      },
+      "errors": []
+    }
+  ]
+}

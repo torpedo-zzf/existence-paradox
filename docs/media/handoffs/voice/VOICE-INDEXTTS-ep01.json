@@ -3,11 +3,12 @@
   "episode_id": "ep01-slice",
   "provider": "indextts_local",
   "model": "IndexTeam/IndexTTS-2.5 (local Apple Silicon MPS)",
-  "revision": 2,
+  "revision": 3,
   "runtime_generation": false,
   "preserve_native_dialogue": true,
   "preserved_native_dialogue_scenes": [
-    "lin_call"
+    "lin_call",
+    "ending_meeting"
   ],
   "rights_status": "local_synthetic_from_approved_omnivoice_refs",
   "deliverables": [
@@ -27,21 +28,6 @@
       "elapsed_seconds": 17.73
     },
     {
-      "id": "ep01-wake-b2",
-      "scene_id": "wake",
-      "beat_id": "b2",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "支付、门禁、医保，全都灰了。可我整晚都睡在自己床上。",
-      "duration_seconds": 5.19,
-      "wav_path": "assets/inbox/voice/indextts/ep01-wake-b2.wav",
-      "wav_sha256": "601ebc12d8d53d97cd940dcb93c4da3ab157cf5a86ae0b3f93d43487cec221c5",
-      "mp3_path": "assets/generated/voice/ep01-wake-b2.mp3",
-      "mp3_size_bytes": 84052,
-      "mp3_sha256": "c63a5f9e8d8fadab467dbabba41d7cf60a724790288fc38c1d37abd7aedcda65",
-      "elapsed_seconds": 12.98
-    },
-    {
       "id": "ep01-wake-b3",
       "scene_id": "wake",
       "beat_id": "b3",
@@ -55,21 +41,6 @@
       "mp3_size_bytes": 52287,
       "mp3_sha256": "0dfc5206c5c2ce65370a5fa74881af141b9943fc60c0c53ad2178249f9317692",
       "elapsed_seconds": 6.89
-    },
-    {
-      "id": "ep01-terminal_check-b1",
-      "scene_id": "terminal_check",
-      "beat_id": "b1",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "签发时间是三天前凌晨三点十七分。那晚之后到今早，我的记忆像被整段切掉了。",
-      "duration_seconds": 7.384,
-      "wav_path": "assets/inbox/voice/indextts/ep01-terminal_check-b1.wav",
-      "wav_sha256": "e6be7b879c3cbad00e30c1a18c96b396f21cb005d22899a3d7115d8d9df6030a",
-      "mp3_path": "assets/generated/voice/ep01-terminal_check-b1.mp3",
-      "mp3_size_bytes": 119161,
-      "mp3_sha256": "6db02dcdd2ebb51290a1c8365e442cc7cf9caed26c3d4f6c11e6c4570087fcba",
-      "elapsed_seconds": 20.43
     },
     {
       "id": "ep01-terminal_check-b2",
@@ -102,21 +73,6 @@
       "elapsed_seconds": 14.25
     },
     {
-      "id": "ep01-door_anomaly-b2",
-      "scene_id": "door_anomaly",
-      "beat_id": "b2",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "之后再没有开门记录。门是从里面反锁的。这时，林的电话打了进来。",
-      "duration_seconds": 5.782,
-      "wav_path": "assets/inbox/voice/indextts/ep01-door_anomaly-b2.wav",
-      "wav_sha256": "1197c0a790abc71de9ccfb631a56b15402c803ea913ad8b08fed482dc3b53362",
-      "mp3_path": "assets/generated/voice/ep01-door_anomaly-b2.mp3",
-      "mp3_size_bytes": 93665,
-      "mp3_sha256": "e3410fadec78e25c08e61e800a7d537fdee7e0f89b5107d9b3295fcd30da9f34",
-      "elapsed_seconds": 10.72
-    },
-    {
       "id": "ep01-clinic_clue-b1",
       "scene_id": "clinic_clue",
       "beat_id": "b1",
@@ -130,51 +86,6 @@
       "mp3_size_bytes": 97427,
       "mp3_sha256": "e466434972f6267d82ae2859e4c31a59e3000973f9b25f8a26655006f97027f0",
       "elapsed_seconds": 12.15
-    },
-    {
-      "id": "ep01-clinic_clue-b2",
-      "scene_id": "clinic_clue",
-      "beat_id": "b2",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "签字笔迹和我一模一样。手机震了，林再次打来。",
-      "duration_seconds": 4.783,
-      "wav_path": "assets/inbox/voice/indextts/ep01-clinic_clue-b2.wav",
-      "wav_sha256": "46c7d18a9a41575b8ed8a758954d008ef4723a674c1a07bb2395ce3caad3b9d7",
-      "mp3_path": "assets/generated/voice/ep01-clinic_clue-b2.mp3",
-      "mp3_size_bytes": 77783,
-      "mp3_sha256": "cc6f2f972f54f2515bc578a38d273e3eb0f9bc620fc858225f1beed16e1e2ab9",
-      "elapsed_seconds": 9.24
-    },
-    {
-      "id": "ep01-crossroads-b1",
-      "scene_id": "crossroads",
-      "beat_id": "b1",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "电梯到了。脚步声不紧不慢，正停在我家门前。",
-      "duration_seconds": 4.389,
-      "wav_path": "assets/inbox/voice/indextts/ep01-crossroads-b1.wav",
-      "wav_sha256": "f9b2af76a8273db68c498fc42bb048141671419ce73d40bf2ac7f59623125aaa",
-      "mp3_path": "assets/generated/voice/ep01-crossroads-b1.mp3",
-      "mp3_size_bytes": 71096,
-      "mp3_sha256": "5c7867dc043df25d1a3ac278e67df39d5b33bec352d5d815a3e0d38716425ad5",
-      "elapsed_seconds": 8.25
-    },
-    {
-      "id": "ep01-crossroads-b2",
-      "scene_id": "crossroads",
-      "beat_id": "b2",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "留下封存证据，还是走消防通道去见林，只剩最后几秒。",
-      "duration_seconds": 5.747,
-      "wav_path": "assets/inbox/voice/indextts/ep01-crossroads-b2.wav",
-      "wav_sha256": "65a8eef95cbd76e87dbb425233596aaccf283b682541be4c99f6c6d3c989afb5",
-      "mp3_path": "assets/generated/voice/ep01-crossroads-b2.mp3",
-      "mp3_size_bytes": 92830,
-      "mp3_sha256": "5ca665b8c80786c3ef012898e85f075931f5e7d619b3a139e0fb67955705656d",
-      "elapsed_seconds": 11.53
     },
     {
       "id": "ep01-ending_archive-b1",
@@ -205,36 +116,6 @@
       "mp3_size_bytes": 74439,
       "mp3_sha256": "ffe046be4afb8181c4ebdf46791d67582f77cc09fcdfba269ecae5e08cd44a50",
       "elapsed_seconds": 8.29
-    },
-    {
-      "id": "ep01-ending_meeting-b1",
-      "scene_id": "ending_meeting",
-      "beat_id": "b1",
-      "speaker": "你",
-      "reference_voice": "VOICE-002.wav",
-      "spoken_text": "我冲出消防通道撞进湿冷晨雾。林站在街角，看见我的瞬间呼吸停了一拍。",
-      "duration_seconds": 6.908,
-      "wav_path": "assets/inbox/voice/indextts/ep01-ending_meeting-b1.wav",
-      "wav_sha256": "4205fbeac96a4bd5442efa97da2732a2edeae8e5782978006a050cd2f2c3946a",
-      "mp3_path": "assets/generated/voice/ep01-ending_meeting-b1.mp3",
-      "mp3_size_bytes": 111638,
-      "mp3_sha256": "96143a71681ec9230ce36493629367187188e0302166c68f6367a2b14f1fb66d",
-      "elapsed_seconds": 15.66
-    },
-    {
-      "id": "ep01-ending_meeting-b2",
-      "scene_id": "ending_meeting",
-      "beat_id": "b2",
-      "speaker": "林",
-      "reference_voice": "VOICE-001-master-r2.wav",
-      "spoken_text": "别回头，千万别惊动他。你现在正站在马路对面，拿着备用钥匙，看着我们。",
-      "duration_seconds": 6.583,
-      "wav_path": "assets/inbox/voice/indextts/ep01-ending_meeting-b2.wav",
-      "wav_sha256": "468416cdbc00be3857f755db53ec84733568e8581794a1f578d72be6d9d806ac",
-      "mp3_path": "assets/generated/voice/ep01-ending_meeting-b2.mp3",
-      "mp3_size_bytes": 106204,
-      "mp3_sha256": "d838a4f2099964d20f590c9e8c6695bb8b76d3fed91fa6abfe7a21f590430002",
-      "elapsed_seconds": 25.46
     }
   ]
 }

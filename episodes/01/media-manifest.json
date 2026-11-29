@@ -159,6 +159,42 @@
       "model": "MiniMax-H3 (task 2125500237281681408)",
       "rights": "metaso_direct_pilot_native_dialogue_with_omnivoice_ref",
       "review_status": "approved"
+    },
+    {
+      "id": "EP01-S03-VID01-768p",
+      "episode": "ep01-slice",
+      "type": "video",
+      "path": "assets/generated/video/EP01-S03-VID01-768p.mp4",
+      "size_bytes": 3660166,
+      "sha256": "d0a28ca02742f9cc1fb53aa9161d97bd4bb334a6e6d7b6dd49c616322fc82596",
+      "producer": "metaso_minimax_h3_direct",
+      "model": "MiniMax-H3 (task 2126938046238576640)",
+      "rights": "metaso_direct_pilot_native_ambience",
+      "review_status": "review"
+    },
+    {
+      "id": "EP01-S06-VID01-768p",
+      "episode": "ep01-slice",
+      "type": "video",
+      "path": "assets/generated/video/EP01-S06-VID01-768p.mp4",
+      "size_bytes": 1304956,
+      "sha256": "cb2b24b70cf9e1112823bc1ade9ece7571c998d572531b5342e0b4719e192454",
+      "producer": "metaso_minimax_h3_direct",
+      "model": "MiniMax-H3 (task 2126938048702464000)",
+      "rights": "metaso_direct_pilot_native_ambience",
+      "review_status": "review"
+    },
+    {
+      "id": "EP01-S08-VID01-768p",
+      "episode": "ep01-slice",
+      "type": "video",
+      "path": "assets/generated/video/EP01-S08-VID01-768p.mp4",
+      "size_bytes": 5604272,
+      "sha256": "62190e09143af8e637d410dd0fe1bc60d158c3210cb4a9fdda563a386a6c70e9",
+      "producer": "metaso_minimax_h3_direct",
+      "model": "MiniMax-H3 (task 2126938052228042752)",
+      "rights": "metaso_direct_pilot_native_dialogue_with_omnivoice_ref",
+      "review_status": "review"
     }
   ]
 }

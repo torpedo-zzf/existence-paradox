@@ -25,8 +25,9 @@ test('UI-102: subtitles, beat progression, replay, and keyboard shortcuts work',
   assert.equal(ctrl.getViewModel().subtitlesEnabled, true);
 
   // Advance to last beat with Space
-  ctrl.handleKey(' ');
-  ctrl.handleKey(' ');
+  while (!ctrl.getViewModel().isLastBeat) {
+    ctrl.handleKey(' ');
+  }
   vm = ctrl.getViewModel();
   assert.equal(vm.isLastBeat, true);
 
