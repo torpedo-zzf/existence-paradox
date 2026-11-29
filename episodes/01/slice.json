@@ -2,7 +2,7 @@
   "id": "ep01-slice",
   "version": 1,
   "title": "存在悖论 · 第一章：查无此人",
-  "subtitle": "Phase 2 完整试拍版（真图 + 768P 原生音画视频 + Suno 配乐 + IndexTTS-2.5 配音）",
+  "subtitle": "Phase 2 影视级升级版（5 段 768P 原生音画视频 + 4 首 Suno 配乐 + 去旁白剪辑）",
   "startScene": "wake",
   "evidence": [
     {
@@ -57,17 +57,10 @@
           "audio": "./assets/generated/voice/ep01-wake-b1.mp3"
         },
         {
-          "id": "b2",
-          "speaker": "你",
-          "text": "支付、门禁、医保，全都灰了。可我整晚都睡在自己床上。",
-          "durationMs": 5640,
-          "audio": "./assets/generated/voice/ep01-wake-b2.mp3"
-        },
-        {
           "id": "b3",
           "speaker": "你",
           "text": "客厅门锁的指示灯，正在闪烁。",
-          "durationMs": 3643,
+          "durationMs": 3200,
           "audio": "./assets/generated/voice/ep01-wake-b3.mp3"
         }
       ],
@@ -119,13 +112,6 @@
       },
       "beats": [
         {
-          "id": "b1",
-          "speaker": "你",
-          "text": "签发时间是三天前凌晨 03:17……那晚之后到今早，我的记忆像被整段切掉了。",
-          "durationMs": 7834,
-          "audio": "./assets/generated/voice/ep01-terminal_check-b1.mp3"
-        },
-        {
           "id": "b2",
           "speaker": "终端",
           "text": "检测到两条未同步本地异常：玄关掌纹离线日志；第七连续性诊所加密回执。",
@@ -175,26 +161,19 @@
       "timecode": "2042-11-25 06:46",
       "mood": "investigation",
       "media": {
-        "type": "still",
-        "src": "./assets/inbox/LOC-003/LOC-003-r1.png",
-        "poster": null,
-        "caption": "【占位画面】特写：玄关门锁屏幕显示“22:18 掌纹匹配 99.8% · 外出”，下一行空白。",
-        "palette": "amber-dusk"
+        "type": "video",
+        "src": "./assets/generated/video/EP01-S03-VID01-768p.mp4",
+        "poster": "./assets/inbox/LOC-003/LOC-003-r1.png",
+        "caption": "玄关智能门锁红光闪烁，手机震动响起。",
+        "palette": "crimson-slate"
       },
       "beats": [
         {
           "id": "b1",
           "speaker": "门锁系统",
           "text": "昨晚 22:18，主户主掌纹验证通过（置信度 99.8%）——离开室内。",
-          "durationMs": 7358,
+          "durationMs": 6000,
           "audio": "./assets/generated/voice/ep01-door_anomaly-b1.mp3"
-        },
-        {
-          "id": "b2",
-          "speaker": "你",
-          "text": "之后再没有开门记录。门是从里面反锁的……这时，林的电话打了进来。",
-          "durationMs": 6232,
-          "audio": "./assets/generated/voice/ep01-door_anomaly-b2.mp3"
         }
       ],
       "choices": [
@@ -248,13 +227,6 @@
           "text": "第七连续性诊所 · 个体身份核验：双轨同步已完成，异常体待回收。",
           "durationMs": 6476,
           "audio": "./assets/generated/voice/ep01-clinic_clue-b1.mp3"
-        },
-        {
-          "id": "b2",
-          "speaker": "你",
-          "text": "签字笔迹和我一模一样。手机震了——林再次打来。",
-          "durationMs": 5233,
-          "audio": "./assets/generated/voice/ep01-clinic_clue-b2.mp3"
         }
       ],
       "choices": [
@@ -292,12 +264,6 @@
           "speaker": "林",
           "text": "“喂？你怎么又换了备用线路打过来？十分钟前你不是刚在楼下拿走备用钥匙吗？”",
           "durationMs": 3400
-        },
-        {
-          "id": "b2",
-          "speaker": "旁白",
-          "text": "林的声音里没有恶意，只有真实的困惑。短暂的静电间隙里，你听见林身旁似乎还有路过的早班车声。",
-          "durationMs": 3200
         },
         {
           "id": "b3",
@@ -366,26 +332,18 @@
       "timecode": "2042-11-25 06:53",
       "mood": "unease",
       "media": {
-        "type": "still",
-        "src": "./assets/inbox/LOC-003/LOC-003-r1.png",
-        "poster": null,
-        "caption": "【占位画面】门外走廊感应灯亮起。终端屏幕一侧是本地离线封装进度条，另一侧是林发来的街角坐标。",
-        "palette": "cold-slate"
+        "type": "video",
+        "src": "./assets/generated/video/EP01-S06-VID01-768p.mp4",
+        "poster": "./assets/inbox/LOC-003/LOC-003-r1.png",
+        "caption": "电梯抵达本层，沉稳的脚步声停在门外。",
+        "palette": "crimson-slate"
       },
       "beats": [
         {
           "id": "b1",
-          "speaker": "你",
-          "text": "电梯到了。脚步声不紧不慢，正停在我家门前。",
-          "durationMs": 4839,
-          "audio": "./assets/generated/voice/ep01-crossroads-b1.mp3"
-        },
-        {
-          "id": "b2",
-          "speaker": "你",
-          "text": "留下封存证据，还是走消防通道去见林——只剩最后几秒。",
-          "durationMs": 6197,
-          "audio": "./assets/generated/voice/ep01-crossroads-b2.mp3"
+          "speaker": "走廊监控",
+          "text": "电梯抵达 14 层。脚步声正停在门外。",
+          "durationMs": 6000
         }
       ],
       "choices": [
@@ -479,26 +437,18 @@
       "timecode": "2042-11-25 06:56",
       "mood": "aftermath",
       "media": {
-        "type": "still",
-        "src": "./assets/inbox/LOC-004/LOC-004-r1.png",
-        "poster": null,
-        "caption": "【占位画面】晨雾中的街角，林脸色苍白地攥着备用钥匙，目光越过你的肩膀望向马路对面的红绿灯。",
-        "palette": "amber-dusk"
+        "type": "video",
+        "src": "./assets/generated/video/EP01-S08-VID01-768p.mp4",
+        "poster": "./assets/inbox/LOC-004/LOC-004-r1.png",
+        "caption": "晨雾街角，林压低声音指向马路对面。",
+        "palette": "deep-indigo"
       },
       "beats": [
-        {
-          "id": "b1",
-          "speaker": "你",
-          "text": "我冲出消防通道撞进湿冷晨雾。林站在街角，看见我的瞬间呼吸停了一拍。",
-          "durationMs": 7358,
-          "audio": "./assets/generated/voice/ep01-ending_meeting-b1.mp3"
-        },
         {
           "id": "b2",
           "speaker": "林",
           "text": "“别回头……千万别惊动他。你现在正站在马路对面，拿着备用钥匙，看着我们。”",
-          "durationMs": 7033,
-          "audio": "./assets/generated/voice/ep01-ending_meeting-b2.mp3"
+          "durationMs": 8000
         }
       ],
       "ending": {
