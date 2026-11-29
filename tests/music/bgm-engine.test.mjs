@@ -81,7 +81,8 @@ test('BGM engine: ducks under native video/dialogue and maintains full base_gain
 
   // Narrator still beat WITHOUT beat.audio -> full base_gain (not ducked)
   const silentNarratorBeat = { id: 'b1', speaker: '旁白', text: '无配音旁白' };
-  const unducked = resolveBgmState({ cueSheet: loadedCues, scene: vm.scene, beat: silentNarratorBeat });
+  const stillScene = { id: 'terminal_check', media: { type: 'still' } };
+  const unducked = resolveBgmState({ cueSheet: loadedCues, scene: stillScene, beat: silentNarratorBeat });
   assert.equal(unducked.ducked, false);
   assert.equal(unducked.targetGain, 0.65);
 
