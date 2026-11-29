@@ -2,7 +2,7 @@
   "id": "ep01-slice",
   "version": 1,
   "title": "存在悖论 · 第一章：查无此人",
-  "subtitle": "Phase 2 影视级升级版（5 段 768P 原生音画视频 + 4 首 Suno 配乐 + 去旁白剪辑）",
+  "subtitle": "Phase 2 全动态影视版（8/8 场次 768P 原生音画视频 + 4 首 Suno 配乐 + 去旁白剪辑）",
   "startScene": "wake",
   "evidence": [
     {
@@ -104,10 +104,10 @@
       "timecode": "2042-11-25 06:44",
       "mood": "investigation",
       "media": {
-        "type": "still",
-        "src": "./assets/inbox/LOC-002/LOC-002-r2.png",
-        "poster": null,
-        "caption": "【占位画面】客厅书桌上的折叠终端弹出两层日志：左侧是玄关门锁记录，右侧是一份未归档的诊所加密缓存。",
+        "type": "video",
+        "src": "./assets/generated/video/EP01-S02-VID01-768p.mp4",
+        "poster": "./assets/inbox/LOC-002/LOC-002-r2.png",
+        "caption": "桌面折叠终端微光唤醒，弹出两条本地异常日志。",
         "palette": "steel-cyan"
       },
       "beats": [
@@ -214,11 +214,11 @@
       "timecode": "2042-11-25 06:47",
       "mood": "revelation",
       "media": {
-        "type": "still",
-        "src": "./assets/inbox/LOC-002/LOC-002-r2.png",
-        "poster": null,
-        "caption": "【占位画面】加密文档在暗色屏幕上展开，底部的电子签名与你的笔迹分毫不差。",
-        "palette": "deep-indigo"
+        "type": "video",
+        "src": "./assets/generated/video/EP01-S04-VID01-768p.mp4",
+        "poster": "./assets/inbox/LOC-002/LOC-002-r2.png",
+        "caption": "加密回执微光闪烁，远处手机持续震动。",
+        "palette": "amber-dusk"
       },
       "beats": [
         {
@@ -401,11 +401,11 @@
       "timecode": "2042-11-25 06:55",
       "mood": "aftermath",
       "media": {
-        "type": "still",
-        "src": "./assets/inbox/LOC-003/LOC-003-r1.png",
-        "poster": null,
-        "caption": "【占位画面】离线加密卡弹出红灯转绿；同一瞬间，门锁响起掌纹验证通过的提示音，门把手缓缓下压。",
-        "palette": "deep-indigo"
+        "type": "video",
+        "src": "./assets/generated/video/EP01-S07-VID01-768p.mp4",
+        "poster": "./assets/inbox/LOC-003/LOC-003-r1.png",
+        "caption": "门锁亮起绿灯，金属门把手在寂静中缓缓压下。",
+        "palette": "cold-slate"
       },
       "beats": [
         {
